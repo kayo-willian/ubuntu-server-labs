@@ -217,7 +217,7 @@ This provided a more detailed view of how the network interface was operating.
 
 ---
 
-# 7. Remote Administration with SSH
+## 7. Remote Administration with SSH
 
 After verifying the server's network configuration, the next step was to access the Ubuntu Server remotely instead of interacting with the VM console.
 
@@ -289,7 +289,7 @@ The `ss` command is useful when troubleshooting services because it allows the a
 
 ---
 
-# 9. VirtualBox NAT Port Forwarding
+## 9. VirtualBox NAT Port Forwarding
 
 The Ubuntu Server VM uses a NAT network.
 
@@ -310,7 +310,7 @@ This means that a connection made to port `2222` on the Ubuntu host is forwarded
 
 ---
 
-# 10. SSH Troubleshooting
+## 10. SSH Troubleshooting
 
 The first attempt to connect remotely failed:
 
@@ -341,7 +341,7 @@ After correcting the forwarded port, the SSH connection was attempted again.
 
 ---
 
-# 11. Successful Remote Access
+## 11. Successful Remote Access
 
 The final SSH connection was successful using:
 
@@ -381,7 +381,7 @@ From this point forward, the Ubuntu Server will be administered primarily throug
 
 ---
 
-# Troubleshooting Summary
+## Troubleshooting Summary
 
 | Problem                             | Investigation                           | Solution                                  |
 | ----------------------------------- | --------------------------------------- | ----------------------------------------- |
@@ -392,7 +392,7 @@ From this point forward, the Ubuntu Server will be administered primarily throug
 
 ---
 
-# Key Takeaways
+## Key Takeaways
 
 * Linux network interfaces can be inspected with `ip addr`.
 * Linux routing information can be inspected with `ip route`.
@@ -417,3 +417,5 @@ From this point forward, the Ubuntu Server will be administered primarily throug
 The basic Ubuntu Server networking environment was inspected and validated, and remote administration through SSH was successfully established.
 
 Further server administration tasks will be performed remotely through the SSH terminal rather than through the VM console.
+
+[Lab index](../../README.md) · [Repository overview](../../../README.md)

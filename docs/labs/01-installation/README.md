@@ -1,4 +1,4 @@
-# Ubuntu Server Installation
+# Lab 01 - Ubuntu Server Installation
 
 ## Overview
 
@@ -407,3 +407,8 @@ The installation process introduced several fundamental concepts:
 
 6. A clean initial installation provides a useful foundation for progressively introducing networking, users, permissions, packages, services, security, and multi-server infrastructure.
 
+## Command reference
+
+[Ubuntu CLI cheat sheet (PDF)](../../../resources/ubuntu_cli_cheat_sheet_2025.pdf)
+
+[Lab index](../../README.md) · [Repository overview](../../../README.md)

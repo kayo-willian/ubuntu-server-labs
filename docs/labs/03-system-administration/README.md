@@ -26,7 +26,7 @@ The VirtualBox NAT configuration forwards the host's TCP port `2222` to the SSH 
 
 ---
 
-# 1. System Identification
+## 1. System Identification
 
 ### `hostnamectl`
 
@@ -56,7 +56,7 @@ This distinction is important when administering servers because both names and 
 
 ---
 
-# 2. CPU Information
+## 2. CPU Information
 
 ### `lscpu`
 
@@ -81,7 +81,7 @@ The important administrative lesson is knowing how to obtain CPU information whe
 
 ---
 
-# 3. Memory and Swap
+## 3. Memory and Swap
 
 ### `free -h`
 
@@ -108,7 +108,7 @@ At the time of the test, the server was not using swap.
 
 ---
 
-# 4. Storage Usage
+## 4. Storage Usage
 
 ### `df -h`
 
@@ -148,7 +148,7 @@ The `df` command is particularly important for troubleshooting because a filesys
 
 ---
 
-# 5. Running Services
+## 5. Running Services
 
 ### `systemctl --type=service --state=running`
 
@@ -203,7 +203,7 @@ The important concept is that a server's functionality is provided by multiple s
 
 ---
 
-# 6. Understanding Service States
+## 6. Understanding Service States
 
 During the previous SSH configuration, the SSH service provided a practical example of service management.
 
@@ -244,7 +244,7 @@ These commands will be explored in greater detail during the continuation of thi
 
 ---
 
-# 7. SSH as a Server Administration Tool
+## 7. SSH as a Server Administration Tool
 
 SSH is now the primary method used to administer this Ubuntu Server.
 
@@ -284,7 +284,7 @@ From this point forward, the laboratory administration will primarily be perform
 
 ---
 
-# 8. Initial System Inventory
+## 8. Initial System Inventory
 
 The information collected during the initial inspection can be summarized as:
 
@@ -306,7 +306,7 @@ This type of inventory is useful when an administrator first receives access to 
 
 ---
 
-# Troubleshooting
+## Troubleshooting
 
 The SSH service provided the first real administration troubleshooting scenario in this project.
 
@@ -352,7 +352,7 @@ Host connection
 
 ---
 
-# Key Takeaways
+## Key Takeaways
 
 * `hostnamectl` can be used to identify the operating system, hostname, kernel, architecture, and virtualization environment.
 * `lscpu` provides information about CPU resources available to Linux.
@@ -374,3 +374,5 @@ Host connection
 The initial system inventory and remote administration environment have been established.
 
 The next activities will focus on practical Linux server administration, including service management, system updates, packages, users, permissions, processes, logs, and other tasks commonly performed by Linux administrators.
+
+[Lab index](../../README.md) · [Repository overview](../../../README.md)

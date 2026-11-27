@@ -596,3 +596,5 @@ sudo -u
 * Least privilege is an important principle for server security.
 
 This lab establishes the foundation for managing users, groups, permissions, and access control on Ubuntu Server.
+
+[Lab index](../../README.md) · [Repository overview](../../../README.md)

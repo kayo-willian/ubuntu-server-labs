@@ -313,4 +313,6 @@ For normal package administration, APT is generally the preferred tool.
 
 The lab established the basic package-management workflow required for administering Ubuntu Server.
 
-**Next:** Lab 06 — Web Server
+**Next:** [Lab 06](../06-web-server/README.md) — Web Server
+
+[Lab index](../../README.md) · [Repository overview](../../../README.md)

@@ -282,3 +282,5 @@ Ubuntu Server VM
 **Completed**
 
 A functional Nginx web server was deployed on Ubuntu Server, tested locally, exposed through VirtualBox port forwarding, and accessed successfully from the host machine.
+
+[Lab index](../../README.md) · [Repository overview](../../../README.md)
