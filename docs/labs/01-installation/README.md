@@ -1,5 +1,7 @@
 # Lab 01 - Ubuntu Server Installation
 
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/01-instalacao/README.md) · [Lab index](../../README.md) · [Next lab](../02-ubuntu-server-networking/README.md)
+
 ## Overview
 
 This laboratory documents the manual installation and initial setup of Ubuntu Server 24.04 LTS in a VirtualBox virtual machine.

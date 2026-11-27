@@ -1,5 +1,7 @@
 # Lab 04 — Users, Groups & Permissions
 
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/04-usuarios-grupos-permissoes/README.md) · [Lab index](../../README.md) · [Previous lab](../03-system-administration/README.md) · [Next lab](../05-packages-and-updates/README.md)
+
 ## Objective
 
 Learn the fundamentals of user management, groups, file permissions, ownership, shared directories, SGID, and administrative privileges on Ubuntu Server.
@@ -83,7 +85,7 @@ This means:
 | Group  | `r-x`       |
 | Others | `---`       |
 
-Therefore, other users cannot access the directory through normal permissions.
+Therefore, other users outside the group cannot access the directory through normal permissions.
 
 ---
 
@@ -502,7 +504,7 @@ Result:
 labuser is not in the sudoers file.
 ```
 
-This confirms that `labuser` does not have administrative privileges.
+This confirms that `labuser` does not have administrative privileges in the tested context.
 
 However, `labuser` can still work inside `/srv/project` because access was granted through the `developers` group.
 
@@ -556,7 +558,7 @@ Permissions: 770
 SGID:        enabled
 ```
 
-This allows members of `developers` to collaborate inside the directory while preventing access from other users.
+This allows members of `developers` to collaborate inside the directory while preventing access from other users through normal permissions.
 
 ---
 

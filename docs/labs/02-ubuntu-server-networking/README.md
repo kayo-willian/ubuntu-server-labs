@@ -1,5 +1,7 @@
 # Lab 02 - Ubuntu Server Networking
 
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/02-redes-no-ubuntu-server/README.md) · [Lab index](../../README.md) · [Previous lab](../01-installation/README.md) · [Next lab](../03-system-administration/README.md)
+
 ## Objective
 
 Understand the basic network configuration and operation of an Ubuntu Server, including network interfaces, IP addressing, routing, DNS, connectivity testing, and remote administration through SSH.

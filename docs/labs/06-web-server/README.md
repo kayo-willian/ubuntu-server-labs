@@ -1,5 +1,7 @@
 # Lab 06 — Web Server
 
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/06-servidor-web/README.md) · [Lab index](../../README.md) · [Previous lab](../05-packages-and-updates/README.md)
+
 ## Objective
 
 Deploy a basic web server on Ubuntu Server using Nginx and make it accessible from the host machine through VirtualBox port forwarding.
@@ -162,7 +164,7 @@ The default page was inspected with:
 sudo cat /var/www/html/index.nginx-debian.html
 ```
 
-This demonstrated that Nginx serves web content from `/var/www/html`.
+This demonstrated that Nginx serves web content from `/var/www/html` in this configuration.
 
 ---
 

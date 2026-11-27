@@ -1,5 +1,7 @@
 # Lab 05 — Packages & Updates
 
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/05-pacotes-e-atualizacoes/README.md) · [Lab index](../../README.md) · [Previous lab](../04-users-groups-permissions/README.md) · [Next lab](../06-web-server/README.md)
+
 ## Objective
 
 Learn the fundamentals of package management in Ubuntu Server using APT and DPKG.
@@ -17,7 +19,7 @@ In this lab, package installation, removal, updates, package search, package inf
 | Architecture           | x86_64                    |
 | Package Manager        | APT                       |
 | Low-level Package Tool | DPKG                      |
-| Repository Format      | `.deb`                    |
+| Package Format      | `.deb`                    |
 
 ---
 

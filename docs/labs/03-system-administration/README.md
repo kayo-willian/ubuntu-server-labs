@@ -1,5 +1,7 @@
 # Lab 03 - Ubuntu Server System Administration
 
+[Português (Brasil)](../../../pt-BR/docs/laboratorios/03-administracao-de-sistemas/README.md) · [Lab index](../../README.md) · [Previous lab](../02-ubuntu-server-networking/README.md) · [Next lab](../04-users-groups-permissions/README.md)
+
 ## Objective
 
 Begin administering an Ubuntu Server through the command line and understand the basic information, resources, services, and system components that an administrator needs to monitor and manage.

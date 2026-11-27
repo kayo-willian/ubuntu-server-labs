@@ -1,6 +1,6 @@
 # Ubuntu Server lab documentation
 
-[Repository overview](../README.md)
+[Repository overview](../README.md) · [Português (Brasil)](../pt-BR/docs/README.md)
 
 The lab numbers follow the order of the original experiments.
 
@@ -11,7 +11,7 @@ The lab numbers follow the order of the original experiments.
 - [Lab 05 — Packages & Updates](labs/05-packages-and-updates/README.md)
 - [Lab 06 — Web Server](labs/06-web-server/README.md)
 
-[Ubuntu CLI cheat sheet (PDF)](../resources/ubuntu_cli_cheat_sheet_2025.pdf)
+[Ubuntu CLI cheat sheet (PDF)](../resources/ubuntu_cli_cheat_sheet_2025.pdf) · [Learning roadmap](learning-roadmap.md) · [Command reference](command-reference.md)
 
 ## About these records
 
